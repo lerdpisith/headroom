@@ -1,0 +1,29 @@
+{
+  "project": "headroom — context compression layer for LLM agents",
+  "active": "FEAT-000",
+  "notes": "One feature at a time. 'active' must point at exactly one id with status in_progress. Replace the placeholder below with real work; keep done-criteria concrete and gate-verifiable. Per CONTRIBUTING.md, new features need an issue + maintainer sign-off before implementation.",
+  "features": [
+    {
+      "id": "FEAT-000",
+      "name": "PLACEHOLDER — replace with the next real piece of work",
+      "description": "Describe the single, shippable change in one or two sentences. For cross-language work, note whether it touches headroom/ (Python), crates/ (Rust), or sdk/ (TS).",
+      "status": "todo",
+      "dependencies": [],
+      "scope": "Name the file(s) / module(s) under headroom/, crates/, or sdk/ this change touches.",
+      "out_of_scope": [
+        "Refactor-only changes (not allowed unless a maintainer asked, as part of a concrete fix)",
+        "New features without an issue + maintainer sign-off (see CONTRIBUTING.md)",
+        "Adding or bumping a dependency without written justification + human review",
+        "Touching the headroom:rtk-instructions sentinel block in AGENTS.md"
+      ],
+      "done": [
+        "make ci-precheck is green (rust fmt/clippy/test + affected python tests + commitlint)",
+        "Real behavior proof captured (exact command run after the patch + observed result), not just tests/mocks",
+        "Rust core still builds and imports if crates/ changed (make verify-rust-core)",
+        "Conventional commit messages; no unjustified deps",
+        "Evidence recorded in progress.md"
+      ],
+      "evidence": ""
+    }
+  ]
+}
